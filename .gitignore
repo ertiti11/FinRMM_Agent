@@ -1,0 +1,82 @@
+# .gitignore para proyectos C# / .NET (Visual Studio, Rider, VSCode)
+# Ignora binarios, artefactos de compilación y archivos de configuración locales
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+*/publish/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+.nuget/packages/
+.nuget/packages/*
+
+# Logs, test results, cobertura
+TestResults/
+*.trx
+*.log
+*.coverage
+coverage/
+coverage.opencover.xml
+
+# Compiled files, symbols, installers
+*.dll
+*.exe
+*.appx
+*.msi
+*.pdb
+*.ilk
+*.obj
+
+# Rider / ReSharper / other tooling
+_ReSharper*/
+*.ReSharper*/
+*.DotSettings
+*.DotSettings.user
+*.ncrunch*
+*.ide/
+
+# Publish / deployment
+*.Publish.xml
+publish/
+wwwroot/
+
+# ASP.NET temp / user secrets
+appsettings.Development.json
+secrets.json
+secrets.*.json
+
+# Entity Framework
+efmigrationshistory
+*.efcore
+
+# Misc
+*.cache
+*.bak
+*.swp
+*.tmp
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+.DS_Store
